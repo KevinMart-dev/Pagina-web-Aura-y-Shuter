@@ -1,0 +1,190 @@
+s<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio | Aura & Shutter</title>
+    <style>
+        body {
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: white;
+            background-color: #000;
+        }
+
+        
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.9)), 
+                        url('https://images.unsplash.com/photo-1516035069371-29a1b244cc32?q=80&w=1638&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        nav {
+            position: absolute;
+            top: 0;
+            width: 100%;
+            background: rgba(0,0,0,0.5);
+            padding: 25px 0;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+            backdrop-filter: blur(10px);
+            text-align: center; 
+        }
+
+        nav a {
+            color: #d4af37;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            transition: 0.3s;
+        }
+
+        nav a:hover { color: white; }
+
+    
+        .hero-content h1 {
+            font-size: 5rem;
+            margin: 0;
+            color: #d4af37;
+            text-transform: uppercase;
+            letter-spacing: 15px;
+            text-shadow: 0 0 20px rgba(214, 175, 55, 0.6);
+            animation: fadeInDown 1.5s ease;
+        }
+
+        .hero-content p {
+            font-size: 1.5rem;
+            max-width: 800px;
+            margin: 20px auto;
+            color: #eee;
+            font-style: italic;
+            letter-spacing: 2px;
+            animation: fadeInUp 2s ease;
+        }
+
+        .features-container {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            padding: 80px 20px;
+            background: #050505;
+            flex-wrap: wrap;
+        }
+
+        .feature-box {
+            width: 300px;
+            padding: 40px;
+            background: #111;
+            border: 1px solid #222;
+            border-radius: 5px;
+            transition: 0.5s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .feature-box:hover {
+            border-color: #d4af37;
+            transform: translateY(-15px);
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.1);
+        }
+
+        .feature-box h3 {
+            color: #d4af37;
+            font-size: 1.2rem;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            margin-bottom: 15px;
+        }
+
+        .feature-box p {
+            color: #888;
+            line-height: 1.6;
+            font-size: 0.9rem;
+        }
+
+        .btn-main {
+            margin-top: 30px;
+            padding: 15px 40px;
+            background: transparent;
+            color: #d4af37;
+            border: 2px solid #d4af37;
+            text-transform: uppercase;
+            font-weight: bold;
+            letter-spacing: 3px;
+            cursor: pointer;
+            transition: 0.4s;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn-main:hover {
+            background: #d4af37;
+            color: #000;
+            box-shadow: 0 0 20px rgba(212, 175, 55, 0.4);
+        }
+
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-50px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(50px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @media (max-width: 768px) {
+            .hero-content h1 { font-size: 2.5rem; letter-spacing: 5px; }
+            nav a { margin: 0 10px; font-size: 0.85rem; } 
+        }
+    </style>
+</head>
+<body>
+
+    <div class="hero">
+       
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="portafolio.html">Portafolio</a>
+            <a href="paquetes.html">Paquetes</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+
+        <div class="hero-content">
+            <h1>Aura & Shutter</h1>
+            <p>Capturando la esencia de tus momentos más especiales.</p>
+            <p>Hacemos de tu fiesta un momento inolvidable.</p>
+            <a href="paquetes.html" class="btn-main">Ver Paquetes</a>
+        </div>
+    </div>
+
+    <section class="features-container">
+        <div class="feature-box">
+            <h3>Visión</h3>
+            <p>Buscamos el ángulo perfecto que transmita la emoción real de cada segundo.</p>
+        </div>
+
+        <div class="feature-box">
+            <h3>Calidad</h3>
+            <p>Entrega de material en alta resolución con edición cinematográfica profesional.</p>
+        </div>
+
+        <div class="feature-box">
+            <h3>Pasión</h3>
+            <p>No solo tomamos fotografías; creamos legados visuales para toda la vida.</p>
+        </div>
+    </section>
+
+</body>
+</html>

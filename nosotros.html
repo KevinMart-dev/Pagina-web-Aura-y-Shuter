@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nosotros | Aura & Shutter</title>
+    <style>
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #0b111e; 
+            color: #ffffff;
+            font-family: sans-serif; 
+        }
+
+        
+        header {
+            width: 100%;
+            background-color: #0b111e;
+            padding-top: 25px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid #d4af37; 
+        }
+
+        nav {
+            display: flex;
+            justify-content: center; 
+            align-items: center;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 40px; 
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #d4af37; 
+            font-size: 1rem;
+            text-transform: uppercase;
+            font-weight: bold;
+            letter-spacing: 1px;
+            transition: opacity 0.3s ease;
+        }
+
+        nav ul li a:hover,
+        nav ul li a.active {
+            opacity: 0.7; 
+        }
+
+        .about-container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 60px 20px 100px 20px;
+            text-align: center;
+        }
+
+        .main-title {
+            font-size: 2.8rem;
+            color: #d4af37; 
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 30px;
+        }
+
+        .about-content {
+            background-color: #121824; 
+            border: 1px solid rgba(212, 175, 55, 0.2); 
+            padding: 45px;
+            border-radius: 8px;
+            text-align: justify; 
+            line-height: 1.8;
+            font-size: 1.05rem;
+        }
+
+        .about-content p {
+            margin-bottom: 20px;
+            opacity: 0.9;
+        }
+
+        .about-content p:last-child {
+            margin-bottom: 0;
+        }
+
+        .highlight-text {
+            color: #d4af37;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            background-color: #0b111e;
+            border-top: 1px solid rgba(212, 175, 55, 0.1);
+            font-size: 0.85rem;
+            opacity: 0.6;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <ul>
+                <li><a href="inicio.html">Inicio</a></li>
+                <li><a href="nosotros.html" class="active">Nosotros</a></li>
+                <li><a href="portafolio.html">Portafolio</a></li>
+                <li><a href="paquetes.html">Paquetes</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="about-container">
+        <h1 class="main-title">Quiénes Somos</h1>
+        
+        <div class="about-content">
+            <p>En <span class="highlight-text">Aura & Shutter</span>, nos dedicamos a transformar instantes efímeros en recuerdos eternos a través del arte de la fotografía. Creemos que cada evento, cada mirada y cada atmósfera posee una esencia única —un aura— que merece ser capturada con la máxima precisión y sensibilidad visual.</p>
+            
+            <p>Nuestro enfoque abarca <span class="highlight-text">todo tipo de eventos y proyectos visuales</span>. Desde la elegancia y emoción de un Paquete Nupcial o la magia vibrante de unos XV Años, hasta la complejidad técnica de la fotografía editorial de moda y las sesiones nocturnas con un estilo marcadamente cinematográfico. No dejamos ningún detalle al azar; dominamos el juego de luces y sombras para que cada imagen hable por sí sola.</p>
+            
+            <p>Trabajamos con pasión y profesionalismo para ofrecerte un servicio de alta calidad que no solo documente tus momentos más importantes, sino que los eleve a un nivel estético superior. Capturamos tu realidad, diseñamos tus recuerdos.</p>
+        </div>
+    </section>
+
+  
+    <footer>
+        <p>&copy; 2026 Aura & Shutter. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>

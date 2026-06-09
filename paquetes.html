@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paquetes | Aura & Shutter</title>
+    <style>
+        body {
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: white;
+            background-color: #000;
+        }
+
+        
+        .page-container {
+            min-height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.85)), 
+                        url('https://images.unsplash.com/photo-1516035069371-29a1b244cc32?q=80&w=1638&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            padding-bottom: 50px;
+        }
+
+        nav {
+            background: rgba(0,0,0,0.9);
+            padding: 20px 0;
+            text-align: center;
+            border-bottom: 1px solid #d4af37;
+        }
+
+        nav a {
+            color: #d4af37;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            transition: 0.3s;
+        }
+
+        nav a:hover { color: white; }
+
+        .header-title { text-align: center; padding: 50px 20px; }
+        .header-title h1 {
+            font-size: 3rem;
+            letter-spacing: 5px;
+            margin: 0;
+            color: #d4af37;
+            text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+        }
+
+        .instruccion {
+            text-align: center;
+            color: #aaa;
+            margin-bottom: 30px;
+            font-style: italic;
+        }
+
+        
+        .paquetes-grid {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .paquete-card {
+            width: 350px;
+            background: #111;
+            border-radius: 15px;
+            overflow: hidden;
+            border: 1px solid #333;
+            transition: transform 0.4s ease, border-color 0.4s ease;
+            cursor: pointer;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        .paquete-card:hover {
+            transform: translateY(-10px);
+            border-color: #d4af37;
+        }
+
+        .paquete-card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            filter: grayscale(40%);
+            transition: 0.5s;
+        }
+
+        .paquete-card:hover img { filter: grayscale(0%); }
+
+        .paquete-card h2 {
+            text-align: center;
+            padding: 20px;
+            margin: 0;
+            background: #111;
+            color: #d4af37;
+            text-transform: uppercase;
+            font-size: 1.3rem;
+        }
+
+        
+        .info-detallada {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.5s ease-out, padding 0.5s ease;
+            background: #1a1a1a;
+            padding: 0 25px;
+        }
+
+        
+        .active .info-detallada {
+            max-height: 500px; /* Ajusta según el contenido */
+            padding: 25px;
+            border-top: 1px solid #d4af37;
+        }
+
+        .info-detallada ul { list-style: none; padding: 0; margin: 0; }
+        .info-detallada li {
+            padding: 12px 0;
+            border-bottom: 1px solid #333;
+            color: #ddd;
+            font-size: 0.95rem;
+        }
+
+        .info-detallada li b { color: #d4af37; }
+        .info-detallada li:last-child { border-bottom: none; }
+    </style>
+</head>
+<body>
+
+    <div class="page-container">
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="paquetes.html">Paquetes</a>
+            <a href="contacto.html">Contacto</a>
+            <a href="portafolio.html">portafolio</a>
+            <a href="nosotros.html">nosotros</a>
+
+        </nav>
+
+        <div class="header-title">
+            <h1>NUESTROS PAQUETES</h1>
+        </div>
+
+        <p class="instruccion">Toca una imagen para descubrir los detalles del servicio</p>
+
+        <div class="paquetes-grid">
+            
+            <div class="paquete-card" onclick="toggleCard(this)">
+                <img src="https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1470&auto=format&fit=crop" alt="Boda">
+                <h2>Paquete Nupcial</h2>
+                <div class="info-detallada">
+                    <ul>
+                        <li><b>Video:</b> 4 Horas de grabación profesional</li>
+                        <li><b>Fotografía:</b> 80 fotos editadas en alta resolución</li>
+                        <li><b>Extra:</b> Sesión de fotos previa al evento</li>
+                        <li><b>Regalo:</b> Un cuadro impreso conmemorativo</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="paquete-card" onclick="toggleCard(this)">
+                <img src="https://i.pinimg.com/originals/60/89/ce/6089ce940b605e9e181c02c0fb1a883d.jpg" alt="XV Años ">
+                <h2>Paquete XV Años</h2>
+                <div class="info-detallada">
+                    <ul>
+                        <li><b>Video:</b> Grabación completa de la fiesta</li>
+                        <li><b>Decoración:</b> Dos cuadros impresos de lujo</li>
+                        <li><b>Recuerdo:</b> Un Foto Álbum personalizado</li>
+                        <li><b>Digital:</b> Entrega de todas las fotos editadas</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="paquete-card" onclick="toggleCard(this)">
+                <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?q=80&w=1470&auto=format&fit=crop" alt="Eventos">
+                <h2>Eventos Especiales</h2>
+                <div class="info-detallada">
+                    <ul>
+                        <li><b>A tu medida:</b> Personalizamos el paquete según tus necesidades</li>
+                        <li><b>Versatilidad:</b> Graduaciones, bautizos o corporativos</li>
+                        <li><b>Consulta:</b> Tú decides el tiempo y los entregables</li>
+                        <li><b>Atención:</b> Presupuesto ajustado a lo que buscas</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script>
+        function toggleCard(element) {
+            // Cerramos las otras por si hay alguna abierta
+            const cards = document.querySelectorAll('.paquete-card');
+            cards.forEach(card => {
+                if(card !== element) card.classList.remove('active');
+            });
+            
+            // Abrimos o cerramos la seleccionada
+            element.classList.toggle('active');
+        }
+    </script>
+
+</body>
+</html>
